@@ -18,8 +18,8 @@
 | Detail | Information |
 |---|---|
 | **Project Name** | CollabFlow |
-| **Student Name** | Anshuman Jha |
-| **Roll Number** | 2501010110 |
+| **Student Name** | Anubhab Bhattacharjee |
+| **Roll Number** | 2501010100 |
 | **Course** | Web Development Backend & Full-Stack Capstone |
 | **Academic Year** | 2026 |
 | **Project Type** | Backend & Full-Stack Web Development |
